@@ -47,7 +47,7 @@ specify the user by using the -l flag (as in the above example).
 
 3.Type this into your terminal session once your are successfully logged in:
 
-      `wget -O /tmp/hpms_install http://homepass.chaoticconfused.com/hpms_install`
+      wget -O /tmp/hpms_install http://homepass.chaoticconfused.com/hpms_install
 
 4.Leave it alone.  This process could take a few minutes to complete.  Once it
 completes, you should start receiving streetpasses.
