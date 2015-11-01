@@ -1,4 +1,4 @@
-This is a wiki for hams, the Homepass Mac Switcher (give me a break).  I am going to copy/paste this from the README.txt file, because most of you cannot survive if a wiki page doesn't exist.  That is what this page (and I) are here for.
+This is a wiki for hpms, the Homepass Mac Switcher (give me a break).  I am going to copy/paste this from the README.txt file, because most of you cannot survive if a wiki page doesn't exist.  That is what this page (and I) are here for.
 
 This is going to be very basic.  First off:
 
