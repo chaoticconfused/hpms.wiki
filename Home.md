@@ -24,13 +24,13 @@ in mind.
 
 **-------------------------------INSTRUCTIONS-------------------------------------**
 
-1. Figure out what hardware your router uses.  To this, go to your router's main
+1.Figure out what hardware your router uses.  To this, go to your router's main
 page (usually 192.168.1.1 in your favorite browser).  Then, navigate to
 Setup -> Router.  Look for the section labeled "CPU".  Under this section, look
 for "CPU Model".  If it does not say "Atheros" or "Broadcom", STOP HERE, YOU ARE
 DONE!!!  If you do not heed this warning, proceed at your own risk.
 
-2. Telnet/SSH into your router by typing into a terminal program/application:
+2.Telnet/SSH into your router by typing into a terminal program/application:
 
                  Telnet
                  [user@foo ~]$ telnet [router ip address] {ENTER}
@@ -45,11 +45,11 @@ The user name will be "root" and the password will be whatever you set your
 password as for the router's admin pages.  In the case of ssh, you may have to
 specify the user by using the -l flag (as in the above example).
 
-3. Type this into your terminal session once your are successfully logged in:
+3.Type this into your terminal session once your are successfully logged in:
 
       `wget -O /tmp/hpms_install http://homepass.chaoticconfused.com/hpms_install`
 
-4. Leave it alone.  This process could take a few minutes to complete.  Once it
+4.Leave it alone.  This process could take a few minutes to complete.  Once it
 completes, you should start receiving streetpasses.
 
 --------------------------------------------------------------------------------
