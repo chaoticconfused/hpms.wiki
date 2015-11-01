@@ -47,9 +47,11 @@ specify the user by using the -l flag (as in the above example).
 
 3.Type this into your terminal session once your are successfully logged in:
 
-      wget -O /tmp/hpms_install http://homepass.chaoticconfused.com/hpms_install/hpms_install_{CPU MODEL}
+      wget -O /tmp/hpms_install http://homepass.chaoticconfused.com/hpms_install/hpms_install_{CPU MODEL}.sh; chmod +x /tmp/hpms_install; /tmp/hpms_install
 
-{CPU MODEL} means either "atheros" or "broadcom".
+{CPU MODEL} means either "atheros" or "broadcom", e.g.
+
+`wget -O /tmp/hpms_install http://homepass.chaoticconfused.com/hpms_install/hpms_install_atheros.sh; chmod +x /tmp/hpms_install; /tmp/hpms_install`
 
 4.Leave it alone.  This process could take a few minutes to complete.  Once it
 completes, you should start receiving streetpasses.
