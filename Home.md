@@ -31,14 +31,15 @@ for "CPU Model".  If it does not say "Atheros" or "Broadcom", STOP HERE, YOU ARE
 DONE!!!  If you do not heed this warning, proceed at your own risk.
 
 2. Telnet/SSH into your router by typing into a terminal program/application:
-           -Telnet:
-                [user@foo ~]$ telnet [router ip address] <ENTER>
-                ddwrt login: root <ENTER>
-                Password: [password for admin account] <ENTER>
 
-          -SSH:
-               [user@foo ~]$ ssh [router ip address] -l root <ENTER>
-               password: [password for admin account] <ENTER>
+                 Telnet
+                 [user@foo ~]$ telnet [router ip address] {ENTER}
+                 ddwrt login: root {ENTER}
+                 Password: [password for admin account] {ENTER}
+           
+                 SSH
+                 [user@foo ~]$ ssh [router ip address] -l root {ENTER}
+                 password: [password for admin account] {ENTER}
 
 The user name will be "root" and the password will be whatever you set your
 password as for the router's admin pages.  In the case of ssh, you may have to
