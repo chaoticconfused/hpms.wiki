@@ -2,7 +2,7 @@ This is a wiki for hams, the Homepass Mac Switcher (give me a break).  I am goin
 
 This is going to be very basic.  First off:
 
-### _**-----------------THIS IS ONLY FOR DD-WRT BASED ROUTERS--------------------------**_
+### _**THIS IS ONLY FOR DD-WRT BASED ROUTERS**_
 
 If you are not using a DD-WRT router, you should not use this script.  Period.
 End of story.  You could mess things up.  The author, GBATEMP, its
